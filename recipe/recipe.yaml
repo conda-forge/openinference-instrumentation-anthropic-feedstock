@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: openinference-instrumentation-anthropic
-  version: "3.3.9"
+  version: "3.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/openinference_instrumentation_anthropic-${{ version }}.tar.gz
-  sha256: e8c70376d281563e372925e7928c03c4f71e085f6469828a0fad00ce11442a17
+  sha256: 1395673aa729cd2f7da73bc3710290dbb954087ffd813cb0c084d7401942a014
 
 build:
   number: 0
